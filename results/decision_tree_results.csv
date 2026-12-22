@@ -1,0 +1,2 @@
+Algorithm,Training Accuracy,Testing Accuracy,Macro Precision,Macro Recall,Macro F1,Balanced Accuracy,Cross-validation F1,Overfitting Gap,Training Time,Prediction Time
+Decision Tree,1.0,0.9913294797687862,0.9654605263157895,0.9742757242757243,0.9684313725490196,0.9742757242757243,0.9491670949417642,0.00867052023121384,21.22487760009244,0.015625
